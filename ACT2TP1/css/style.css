@@ -1,0 +1,38 @@
+/* Petites personnalisations par-dessus Bootstrap */
+.navbar-istic {
+    background: #004080;
+}
+
+.navbar-istic .navbar-brand small {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+.hero {
+    background: linear-gradient(160deg, #002b5c, #004080);
+    color: #fff;
+    padding: 3rem 0 4rem;
+}
+
+.hero p {
+    max-width: 60ch;
+    opacity: 0.92;
+    margin-bottom: 0;
+}
+
+/* La carte principale chevauche le bandeau */
+.overlap {
+    margin-top: -2rem;
+}
+
+.table thead th {
+    background: #e9f1ff;
+    color: #002b5c;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+}
